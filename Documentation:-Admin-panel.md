@@ -1,1 +1,1 @@
-todo
+In this admin panel (meganetjes.nl/admin) and underlying pages you are able to edit the meganetjes.nl website. You are also able to visit malsegeluiden.nl/admin from here. Todo: try to remain logged in when switching panels maybe. Maybe we need to give people rights (so we can have malsegeluiden.nl content editors, but those people cannot acces meganetjes.nl/admin).
